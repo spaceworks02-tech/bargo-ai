@@ -784,6 +784,12 @@
       .hb-title { font-size: 16px; }
     }
   </style>
+<style>/* 바르고 CI */
+.nav-logo{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.nav-logo .ci{height:24px;width:auto;display:block}
+.nav-logo span{font-size:13px;letter-spacing:.12em}
+.footer-logo .ci-lockup{height:52px;width:auto;display:block}
+</style>
 </head>
 <body>
 
@@ -794,7 +800,7 @@
 
   <!-- 네비게이션 -->
   <nav>
-    <div class="nav-logo">BARGO<span>_AI</span></div>
+    <a class="nav-logo" href="/" aria-label="바르고 AI 홈"><img class="ci" src="/assets/bargo-ci-white.svg" alt="바르고" width="74" height="24"><span>AI</span></a>
     <div style="display:flex; gap:16px; align-items:center;">
       <a href="#services" class="nav-cta" style="border:none; padding:10px 16px;">솔루션</a>
       <a href="#products" class="nav-cta" style="border:none; padding:10px 16px;">제품</a>
@@ -1230,7 +1236,7 @@
 
   <!-- 푸터 -->
   <footer>
-    <div class="footer-logo">BARGO<span>_AI</span></div>
+    <div class="footer-logo"><img class="ci-lockup" src="/assets/bargo-ci-lockup-white.svg" alt="콘텐츠·관광·AI 바르고 Bargo Co., Ltd." width="109" height="52"></div>
     <div class="footer-info">
       주식회사 바르고 · 대표 김선아<br>
       경남콘텐츠기업지원센터 입주기업 · 경상남도 김해시 관동로 14<br>
