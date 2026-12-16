@@ -87,6 +87,8 @@
     /* 고객 벽 */
     .clients { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--gray); }
     .client { background: var(--black); padding: 28px 24px; font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
+    .client-logo { display: flex; align-items: center; height: 48px; margin-bottom: 12px; }
+    .client-logo img { max-width: 100%; height: auto; }
     .client small { display: block; font-size: 11px; font-weight: 400; color: var(--gray-light); margin-top: 6px; letter-spacing: 0.02em; }
     .fineprint { font-size: 12px; color: var(--gray-light); line-height: 1.9; margin-top: 32px; max-width: 880px; }
 
@@ -534,26 +536,26 @@
     <div class="section-label">Clients &amp; Partners</div>
     <h2 class="section-title reveal">함께 일한 곳들</h2>
     <div class="clients reveal">
-      <div class="client">삼성전자<small>전시 · 홍보관 · 5G 데모</small></div>
-      <div class="client">삼성SDS<small>솔루션 전시관</small></div>
-      <div class="client">삼성전기<small>영상</small></div>
-      <div class="client">제일기획<small>CES · 엑스포 · 포럼</small></div>
-      <div class="client">만도<small>연구소 · 쇼룸 · 모터쇼</small></div>
-      <div class="client">현대모비스<small>쇼룸</small></div>
-      <div class="client">현대자동차<small>전시</small></div>
-      <div class="client">LG전자<small>창이공항 미디어폴</small></div>
-      <div class="client">볼보자동차코리아<small>모터쇼</small></div>
-      <div class="client">신세계<small>매장 미디어</small></div>
-      <div class="client">부산은행<small>기업홍보관</small></div>
-      <div class="client">한국은행<small>공공 홍보</small></div>
-      <div class="client">국토해양부<small>공공 홍보</small></div>
-      <div class="client">한국콘텐츠진흥원<small>협약 과제</small></div>
-      <div class="client">국립광주과학관<small>과학관 콘텐츠 및 솔루션</small></div>
-      <div class="client">한국문화재재단<small>문화 콘텐츠 및 솔루션</small></div>
-      <div class="client">교과서박물관<small>체험 콘텐츠 및 솔루션</small></div>
-      <div class="client">인제대학교<small>AI 기술이전</small></div>
-      <div class="client">엄지하트케어<small>AI 납품</small></div>
-      <div class="client">와송(주)<small>AI 납품</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/samsung.png" alt="삼성전자" width="100" height="33" loading="lazy"></span><small>전시 · 홍보관 · 5G 데모</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/samsung-sds.png" alt="삼성SDS" width="150" height="18" loading="lazy"></span><small>솔루션 전시관</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/samsung-sem.png" alt="삼성전기" width="150" height="21" loading="lazy"></span><small>영상</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/cheil.png" alt="제일기획" width="103" height="32" loading="lazy"></span><small>CES · 엑스포 · 포럼</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/mando.png" alt="만도" width="108" height="31" loading="lazy"></span><small>연구소 · 쇼룸 · 모터쇼</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/mobis.png" alt="현대모비스" width="99" height="33" loading="lazy"></span><small>쇼룸</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/hyundai.png" alt="현대자동차" width="150" height="19" loading="lazy"></span><small>전시</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/lg.png" alt="LG전자" width="149" height="22" loading="lazy"></span><small>창이공항 미디어폴</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/volvo.png" alt="볼보자동차코리아" width="150" height="21" loading="lazy"></span><small>모터쇼</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/shinsegae.png" alt="신세계" width="130" height="25" loading="lazy"></span><small>매장 미디어</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/busanbank.png" alt="부산은행" width="150" height="22" loading="lazy"></span><small>기업홍보관</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/bok.png" alt="한국은행" width="103" height="32" loading="lazy"></span><small>공공 홍보</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/mltm.png" alt="국토해양부" width="73" height="45" loading="lazy"></span><small>공공 홍보</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/kocca.png" alt="한국콘텐츠진흥원" width="144" height="23" loading="lazy"></span><small>협약 과제</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/gnsm.png" alt="국립광주과학관" width="120" height="27" loading="lazy"></span><small>과학관 콘텐츠 및 솔루션</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/kh.png" alt="한국문화재재단" width="129" height="26" loading="lazy"></span><small>문화 콘텐츠 및 솔루션 (당시 한국문화재재단)</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/textbook.png" alt="교과서박물관" width="101" height="33" loading="lazy"></span><small>체험 콘텐츠 및 솔루션</small></div>
+      <div class="client"><span class="client-logo"><img src="assets/clients/inje.png" alt="인제대학교" width="107" height="31" loading="lazy"></span><small>AI 기술이전</small></div>
+      <div class="client"><span class="client-logo">엄지하트케어</span><small>AI 납품</small></div>
+      <div class="client"><span class="client-logo">와송(주)</span><small>AI 납품</small></div>
     </div>
     <p class="fineprint">1999~2007년 항목은 김영철 대표가 삼성전자 재직 중 담당한 업무입니다. 2008~2020년 실적은 <span class="nw">(주)공간제작소</span>·<span class="nw">(주)스페이스웍스가</span> 수행한 것으로, 일부는 대행사를 통한 수행입니다. 고객사 내부 행사와 비공개 프로젝트는 싣지 않았습니다.</p>
   </section>
