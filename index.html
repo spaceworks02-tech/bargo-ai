@@ -777,6 +777,10 @@
     .hb-label { grid-column: 1; font-family: 'Space Grotesk', sans-serif; font-size: 11px; letter-spacing: 0.2em; color: var(--yellow); text-transform: uppercase; }
     .hb-title { grid-column: 1; font-size: 18px; font-weight: 700; line-height: 1.5; word-break: keep-all; }
     .hb-go { grid-column: 2; grid-row: 1 / span 2; font-size: 14px; color: var(--yellow); white-space: nowrap; }
+    /* 구축사례 그리드 안의 실적 카드: 홀수 개일 때 빈 칸을 채운다 */
+    .products-grid > .history-banner { grid-template-columns: 1fr; align-content: center; gap: 16px; margin-top: 0; padding: 52px 48px; }
+    .products-grid > .history-banner .hb-title { font-size: 26px; }
+    .products-grid > .history-banner .hb-go { grid-column: 1; grid-row: auto; font-size: 15px; }
     @media (max-width: 768px) {
       nav a.nav-history { display: none; }
       .history-banner { grid-template-columns: 1fr; padding: 24px; }
@@ -1133,13 +1137,13 @@
         <div class="product-glyph">05</div>
       </div>
 
-    </div>
+      <a href="history.html" class="history-banner reveal reveal-delay-1">
+        <span class="hb-label">Track Record — 1994 → 2026</span>
+        <span class="hb-title">삼성전자 5G 데모부터 국가 행사, 공공 체험관까지 — 바르고 AI 팀의 실적 아카이브</span>
+        <span class="hb-go">실적 보기 →</span>
+      </a>
 
-    <a href="history.html" class="history-banner reveal">
-      <span class="hb-label">Track Record — 1994 → 2026</span>
-      <span class="hb-title">삼성전자 5G 데모부터 국가 행사, 공공 체험관까지 — 바르고 AI 팀의 실적 아카이브</span>
-      <span class="hb-go">실적 보기 →</span>
-    </a>
+    </div>
   </section>
 
   <div class="divider"></div>
