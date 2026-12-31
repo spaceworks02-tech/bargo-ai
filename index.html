@@ -443,6 +443,9 @@
     /* 구축사례 */
     #cases { background: #000; padding: 140px 48px; }
     .case-client { font-size: 13px; font-weight: 700; color: var(--yellow); letter-spacing: 0.02em; margin-bottom: 14px; }
+    .product-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; position: relative; z-index: 1; }
+    .product-actions a { font-size: 13px; color: var(--yellow); border: 1px solid var(--yellow); padding: 11px 16px; text-decoration: none; transition: background 0.2s, color 0.2s; }
+    .product-actions a:hover, .product-actions a:focus-visible { background: var(--yellow); color: #000; }
     .product-award { margin-top: 16px; font-size: 13px; color: var(--yellow); word-break: keep-all; }
     .case-rows { display: grid; grid-template-columns: max-content 1fr; gap: 10px 18px; margin: 0; font-size: 14px; line-height: 1.75; }
     .case-rows dt { font-family: 'Space Grotesk', 'Noto Sans KR', sans-serif; font-size: 11px; letter-spacing: 0.12em; color: var(--yellow); padding-top: 4px; }
@@ -925,9 +928,13 @@
         <p class="product-desc">
           시계열·머신러닝 기반 수요예측 및 자동 발주 시스템.<br>
           복잡한 유통·물류 데이터를 분석해<br>
-          정확한 물량을 자동으로 예측하고 발주합니다.
+          필요한 물량을 예측하고 발주 권고량을 알려줍니다.
         </p>
         <p class="product-award">2025 창업중심대학 선정 · 수행 완료</p>
+        <div class="product-actions">
+          <a href="assets/prodic-sample-report.pdf" target="_blank" rel="noopener">샘플 보고서 보기 (PDF)</a>
+          <a href="https://balju.bargo2023.co.kr/" target="_blank" rel="noopener">사이트 접속 (로그인 필요)</a>
+        </div>
         <div class="product-glyph">01</div>
       </div>
 
